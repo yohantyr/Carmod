@@ -1,1 +1,8 @@
-
+{
+  "item.carmod.compact_car": "Compact Car",
+  "item.carmod.sports_car": "Sports Car",
+  "item.carmod.truck": "Truck",
+  "item.carmod.buggy": "Buggy",
+  "entity.carmod.car": "Car",
+  "item.carmod.hypercar": "Terzo Millennio Hypercar"
+}
