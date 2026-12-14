@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "R": "minecraft:redstone",
+    "C": "minecraft:coal"
+  },
+  "pattern": [
+    "III",
+    "IRI",
+    "C C"
+  ],
+  "result": {
+    "id": "carmod:compact_car",
+    "count": 1
+  }
+}
